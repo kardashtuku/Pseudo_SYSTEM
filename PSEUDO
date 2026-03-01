@@ -1,0 +1,43 @@
+public void Main()
+{
+  
+}
+
+public void Command(string command, string subjection, string interaction, string objection)
+{
+  string[] usable_commands = 
+  {
+    "SEND", #01 - Transfers data
+    "CHANGE", #10 - Changes data
+    "RECEIVE", #11 - Extracts data
+    "DELETE" #00 - Removes data
+  };
+  
+  string[] usable_subjections = 
+  {
+    "_text", #00 - Plaintext data
+    "file-type_" #01 - File data
+  };
+  
+  string[] usable_interactions = 
+  {
+    "TO", #00 - Documents profile and executes command
+    "_from", #01 - Pulls requested data from an ID
+    "for_", #11 - Pulls recommended data from an ID
+    "AT" #10 - Executes command without documenting profile
+  };
+  
+  string[] usable_objections = 
+  {
+    "_name",
+    "SYSTEM",
+    "SELF",
+    "EXAMPLE"
+  };
+  
+  string[] usable_requests = 
+  {
+    "RECOMMENDED_FILE", #0 - recommends a file-based extraction
+    "RECOMMENDED_TEXT" #1 - recommends a plaintext extraction
+  };
+}
